@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Currency Exchange</title>
+</head>
+<link rel="stylesheet" href="forex.css">
+<body>
+
+<div class="header">
+  <h1>XYZ-COMPANY</h1>
+  <p>CURRENCY EXCHANGE PLATFORM</p>
+</div>
+
+<div class="card">
+
+  <div class="row">
+    <div class="field">
+      <label>Amount</label>
+      <input type="number" id="amount" value="100">
+    </div>
+
+    <div class="field">
+      <label>From</label>
+      <select id="from">
+        <option value="usd">USD</option>
+        <option value="rwf">RWF</option>
+        <option value="eur">EUR</option>
+        <option value="gbp">GBP</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label>To</label>
+      <select id="to">
+        <option value="rwf">RWF</option>
+        <option value="usd">USD</option>
+        <option value="eur">EUR</option>
+        <option value="gbp">GBP</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="bottom">
+    <button onclick="convert()">Convert</button>
+
+    <div class="result-box">
+      <small>Result</small>
+      <h2 id="result">10 300</h2>
+    </div>
+  </div>
+
+</div>
+<script src="forex.js"></script>
+</body>
+</html>
